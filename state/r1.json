@@ -7,20 +7,20 @@
   "coverage": "full",
   "open_findings": [],
   "last_run": {
-    "run_id": "01M82AMVS1B37J01M04B5YTRTF",
-    "run_seq": 983,
-    "finished_at": "2026-11-22T19:10:18.761Z"
+    "run_id": "01M9T4B81ZGRGD8Z88FQHVQK19",
+    "run_seq": 987,
+    "finished_at": "2026-12-14T11:17:40.694Z"
   },
   "last_report": {
-    "run_id": "01M8256VYP72CQARM4D80BW6DY",
-    "report_seq": 75,
-    "sha256": "50d2d27a60f5c7e47b35d069c06c728070c7db106d8e2d518e904dc6688b5cc5"
+    "run_id": "01M9T4B81ZGRGD8Z88FQHVQK19",
+    "report_seq": 76,
+    "sha256": "3de9b9d486fda49737878dde9600b3dde618ce0593a7d7afea77a5b399a8172e"
   },
   "policy": {
     "universal_version": "v0.7.1-lab"
   },
   "heartbeat": {
-    "at": "2026-11-22T19:10:18.761Z",
+    "at": "2026-12-14T11:17:40.694Z",
     "interval_s": 1800
   }
 }
