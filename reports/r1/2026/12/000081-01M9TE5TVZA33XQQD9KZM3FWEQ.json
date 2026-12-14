@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "report",
+  "run": {
+    "run_id": "01M9TE5TVZA33XQQD9KZM3FWEQ",
+    "run_seq": 995,
+    "trigger": "manual",
+    "started_at": "2026-12-14T14:09:18.207Z",
+    "finished_at": "2026-12-14T14:09:29.150Z",
+    "agent_version": "0.7.1",
+    "errors": []
+  },
+  "target": {
+    "site_id": "lab",
+    "router_id": "r1",
+    "address": "10.100.1.1",
+    "transport": "api-binary",
+    "routeros_version_reported": "7.20.8 (long-term)",
+    "identity_reported": "R1-v7",
+    "profile_used": "ros7"
+  },
+  "policy": {
+    "universal_version": "v0.7.1-lab",
+    "universal_commit": "8c1f507ea305faa644b28c94bf2fdf5c2f3fdfe7",
+    "local_commit": "f242cb532266ac03629dded5858c7d9b99ab8a6c",
+    "evaluation_mode": "enforce",
+    "mitigation_mode": "auto"
+  },
+  "collection": {
+    "l1": {
+      "required": true,
+      "status": "ok",
+      "duration_ms": 10466
+    },
+    "l2": {
+      "required": true,
+      "status": "ok",
+      "sources": [
+        "zeek",
+        "rita"
+      ],
+      "window": {
+        "from": "2026-12-14T13:09:28.706Z",
+        "to": "2026-12-14T14:09:28.706Z"
+      },
+      "note": "za mało ruchu TCP do oceny utraty pakietów (299 potwierdzeń)"
+    },
+    "l3": {
+      "required": false,
+      "status": "ok",
+      "sources": [
+        "otx"
+      ]
+    }
+  },
+  "verdict": {
+    "posture": "compromise-suspected",
+    "coverage": "full",
+    "findings_total": 1,
+    "findings_new": 1,
+    "findings_resolved": 1
+  },
+  "findings": [
+    {
+      "fingerprint": "sha256:b0fb9cf6e51d9cebcf0ac192dcdf5254bd5ff1fc152a2409dd9fec2140883728",
+      "rule": "policy.dynamic.rogue-resolver",
+      "rule_source": "universal",
+      "also_matched": [],
+      "phase": "dynamic",
+      "severity": "high",
+      "ioc": true,
+      "status": "new",
+      "first_seen_at": "2026-12-14T14:09:28.700Z",
+      "trust": {
+        "observed_by": [
+          "L2"
+        ],
+        "corroborated_by": [],
+        "contradicted_by": [],
+        "divergence": false
+      },
+      "evidence": {
+        "type": "behavioral",
+        "l2_observation": {
+          "destination": "8.8.8.8",
+          "dport": 53,
+          "proto": "udp",
+          "flow_count": 1,
+          "bytes_total": 0,
+          "window": {
+            "from": "2026-12-14T13:09:28.706Z",
+            "to": "2026-12-14T14:09:28.706Z"
+          },
+          "detector": "dns.resolver",
+          "score": null
+        },
+        "l3_corroboration": {
+          "provider": "otx",
+          "verdict": "benign",
+          "categories": []
+        },
+        "local_ref": "ev:01M9TE5TVZA33XQQD9KZM3FWEQ/zeek"
+      }
+    }
+  ],
+  "resolved": [
+    {
+      "fingerprint": "sha256:60f278f4a1c9ccd62415716d4bf39acf5e9d6c215a6477e9d4fc6b3e88afbdf6",
+      "rule": "local.drift.users",
+      "first_seen_at": "2026-12-14T14:07:40.289Z",
+      "resolved_at": "2026-12-14T14:09:28.700Z",
+      "resolved_by": "external-change"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "A-01",
+      "fingerprint": "sha256:b0fb9cf6e51d9cebcf0ac192dcdf5254bd5ff1fc152a2409dd9fec2140883728",
+      "type": "alert",
+      "status": "succeeded",
+      "reason": "R8: wskaźnik kompromitacji lub rozbieżność warstw, wyłącznie alert",
+      "started_at": "2026-12-14T14:09:29.150Z",
+      "finished_at": "2026-12-14T14:09:29.150Z",
+      "external_ref": null,
+      "verification": null,
+      "local_ref": null
+    }
+  ],
+  "integrity": {
+    "report_seq": 81,
+    "previous_report_sha256": "c6c47d82a54feef9c08ad334bc8088139b24cdf3f5acaea916f87395d6a2fa35"
+  }
+}
