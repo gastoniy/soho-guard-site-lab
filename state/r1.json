@@ -3,24 +3,33 @@
   "kind": "state",
   "site_id": "lab",
   "router_id": "r1",
-  "posture": "no-violations",
+  "posture": "site-drift",
   "coverage": "full",
-  "open_findings": [],
+  "open_findings": [
+    {
+      "fingerprint": "sha256:60f278f4a1c9ccd62415716d4bf39acf5e9d6c215a6477e9d4fc6b3e88afbdf6",
+      "rule": "local.drift.users",
+      "rule_source": "local",
+      "severity": "medium",
+      "compromise_indicator": false,
+      "first_seen_at": "2026-12-14T14:07:40.289Z"
+    }
+  ],
   "last_run": {
-    "run_id": "01M9TDZE4H3974ARFTT7DD3K74",
-    "run_seq": 993,
-    "finished_at": "2026-12-14T14:05:59.349Z"
+    "run_id": "01M9TE2H0V2Y4H4X17S344YEAY",
+    "run_seq": 994,
+    "finished_at": "2026-12-14T14:07:45.056Z"
   },
   "last_report": {
-    "run_id": "01M9TDZE4H3974ARFTT7DD3K74",
-    "report_seq": 79,
-    "sha256": "92ea3dc84c4589bf64b18ce86380e7852cfb216e872fe130d4af96babd42aeb9"
+    "run_id": "01M9TE2H0V2Y4H4X17S344YEAY",
+    "report_seq": 80,
+    "sha256": "c6c47d82a54feef9c08ad334bc8088139b24cdf3f5acaea916f87395d6a2fa35"
   },
   "policy": {
     "universal_version": "v0.7.1-lab"
   },
   "heartbeat": {
-    "at": "2026-12-14T14:05:59.349Z",
+    "at": "2026-12-14T14:07:45.056Z",
     "interval_s": 1800
   }
 }
