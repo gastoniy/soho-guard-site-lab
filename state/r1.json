@@ -7,9 +7,9 @@
   "coverage": "full",
   "open_findings": [],
   "last_run": {
-    "run_id": "01M9T4M9D12H0D2X24RFN1Z9P9",
-    "run_seq": 989,
-    "finished_at": "2026-12-14T11:22:36.679Z"
+    "run_id": "01M9TDV4C52N8BTSXZWQFGHK9B",
+    "run_seq": 992,
+    "finished_at": "2026-12-14T14:03:38.130Z"
   },
   "last_report": {
     "run_id": "01M9T4M9D12H0D2X24RFN1Z9P9",
@@ -20,7 +20,7 @@
     "universal_version": "v0.7.1-lab"
   },
   "heartbeat": {
-    "at": "2026-12-14T11:22:36.679Z",
+    "at": "2026-12-14T14:03:38.130Z",
     "interval_s": 1800
   }
 }
