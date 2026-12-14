@@ -528,6 +528,14 @@ users:
   inactivity-policy: none
   inactivity-timeout: 10m
   name: breakglass
+- address: ''
+  comment: 'demo: drift -> PR'
+  disabled: true
+  expired: false
+  group: read
+  inactivity-policy: none
+  inactivity-timeout: 10m
+  name: demo-pr
 - address: 10.100.1.10/32
   comment: BL
   disabled: false
